@@ -44,7 +44,7 @@ class TestUtility(unittest.TestCase):
 **Test Result**
 
 ```
-**TypeError: can't set attributes of built-in/extension type 'datetime.datetime'**
+TypeError: can't set attributes of built-in/extension type 'datetime.datetime'
 ```
 
 由於 python 目前不支援 bulit-in function 的 mock  
