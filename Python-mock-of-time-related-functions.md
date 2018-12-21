@@ -1,5 +1,3 @@
-#   Python mock of time related functions
-
 ##  緣由
 
 在寫Python 程式的時候  
